@@ -1,7 +1,7 @@
 url: $CONTROL_PLANE_URL
 status: up
 code: 200
-responseTime: 1263
-lastUpdated: 2026-11-30T12:32:25.233Z
+responseTime: 1494
+lastUpdated: 2026-12-01T05:17:00.904Z
 startTime: 2026-11-13T00:01:17.794Z
 generator: Upptime <https://github.com/upptime/upptime>
